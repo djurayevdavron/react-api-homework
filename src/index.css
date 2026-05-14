@@ -1,0 +1,33 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif, Times, serif;
+}
+
+.app {
+  background: #9f3737;
+  color: black;
+  min-height: 100vh;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark .product-card,
+.dark .recipe-card {
+  background: #1e1e1e;
+  color: white;
+}
+.dark .clock {
+  background: #e4dada;
+  color: red;
+}
+.dark .section-title {
+  color: #22d3ee;
+}
